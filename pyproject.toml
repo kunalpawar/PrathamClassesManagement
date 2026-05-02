@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel>=0.37"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pratham_classes_transform"
+version = "0.1.0"
+description = "Databricks asset bundle containing genetic logic transformation injected via Python wheel."
+readme = "README.md"
+authors = [
+  { name = "Pratham Classes" }
+]
+license = { text = "MIT" }
+requires-python = ">=3.8"
+dependencies = [
+  "pandas>=1.5",
+  "numpy>=1.24",
+  "databricks-sdk>=1.0",
+  "pyspark>=3.0"
+]
+
+[project.urls]
+"Home" = "https://example.com/pratham-classes"
